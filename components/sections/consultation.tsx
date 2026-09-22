@@ -98,18 +98,15 @@ export function Consultation() {
               borderColor: "rgba(225,118,34,0.25)",
             }}
           >
-            <Calendar size={14} className="text-[#e17622]" />
-            <span className="text-[#e17622] text-sm font-semibold">
+            <Calendar size={14} className="text-[#F58B00]" />
+            <span className="text-[#F58B00] text-sm font-semibold">
               30-Minute Strategy Session
             </span>
           </div>
 
-          <h2
-            className="font-black text-5xl lg:text-6xl text-[#184571] mb-6 leading-tight tracking-tight"
-            style={{ fontFamily: "Outfit, sans-serif" }}
-          >
+          <h2 className="font-black text-5xl lg:text-6xl text-[#13315C] mb-6 leading-tight tracking-tight">
             Ready to Scale Your{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#e17622] to-[#f0b060]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#F58B00] to-[#f0b060]">
               Ecommerce?
             </span>
           </h2>
@@ -136,10 +133,7 @@ export function Consultation() {
               >
                 <Check size={32} className="text-green-400" />
               </div>
-              <h3
-                className="text-white font-black text-2xl mb-2"
-                style={{ fontFamily: "Outfit, sans-serif" }}
-              >
+              <h3 className="text-white font-black text-2xl mb-2">
                 You are booked!
               </h3>
               <p className="text-white/55">
@@ -164,7 +158,7 @@ export function Consultation() {
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 placeholder="Your name"
-                className="flex-1 rounded-xl px-5 py-4 text-black transition-colors border border-[#184571]"
+                className="flex-1 rounded-xl px-5 py-4 text-black transition-colors border border-[#13315C]"
               />
               <input
                 type="email"
@@ -172,11 +166,11 @@ export function Consultation() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="Your email"
-                className="flex-1 rounded-xl px-5 py-4 text-black  transition-colors border border-[#184571]"
+                className="flex-1 rounded-xl px-5 py-4 text-black  transition-colors border border-[#13315C]"
               />
               <button
                 type="submit"
-                className="px-8 py-4 bg-[#e17622] hover:bg-[#f0913c] text-white font-black rounded-xl transition-all duration-300 hover:-translate-y-0.5 whitespace-nowrap"
+                className="px-8 py-4 bg-[#F58B00] hover:bg-[#f0913c] text-white font-black rounded-xl transition-all duration-300 hover:-translate-y-0.5 whitespace-nowrap"
                 style={{ boxShadow: "0 8px 32px rgba(225,118,34,0.35)" }}
               >
                 Book Call

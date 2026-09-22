@@ -90,7 +90,7 @@ export function Testimonials() {
             title="What Our Clients"
             highlight="Say"
             subtitle="Real results from real sellers. This is our average client experience — not our best case."
-            titleColor="text-[#184571]"
+            titleColor="text-[#13315C]"
             subtitleColor="text-black"
           />
         </motion.div>
@@ -107,7 +107,7 @@ export function Testimonials() {
                   transition={{ duration: 0.45 }}
                   className="rounded-3xl p-8 lg:p-12 border"
                   style={{
-                    background: "#184571",
+                    background: "#13315C",
                     borderColor: "rgba(255,255,255,0.07)",
                   }}
                 >
@@ -116,8 +116,8 @@ export function Testimonials() {
                       <Star
                         key={j}
                         size={18}
-                        fill="#e17622"
-                        className="text-[#e17622]"
+                        fill="#F58B00"
+                        className="text-[#F58B00]"
                       />
                     ))}
                   </div>
@@ -132,12 +132,7 @@ export function Testimonials() {
                       style={{ border: "2px solid rgba(225,118,34,0.3)" }}
                     />
                     <div>
-                      <p
-                        className="text-white font-bold text-lg"
-                        style={{ fontFamily: "Outfit, sans-serif" }}
-                      >
-                        {t.name}
-                      </p>
+                      <p className="text-white font-bold text-lg">{t.name}</p>
                       <p className="text-white/45 text-sm">{t.role}</p>
                     </div>
                   </div>
@@ -153,7 +148,7 @@ export function Testimonials() {
                   key={i}
                   onClick={() => setCurrent(i)}
                   aria-label={`Testimonial ${i + 1}`}
-                  className={`h-1.5 rounded-full transition-all duration-300 ${i === current ? "w-8 bg-[#e17622]" : "w-3 bg-[#184571] hover:bg-white/40"}`}
+                  className={`h-1.5 rounded-full transition-all duration-300 ${i === current ? "w-8 bg-[#F58B00]" : "w-3 bg-[#13315C] hover:bg-white/40"}`}
                 />
               ))}
             </div>
@@ -166,7 +161,7 @@ export function Testimonials() {
                 }
                 className="w-10 h-10 rounded-xl flex items-center justify-center text-white/60 hover:text-white transition-all"
                 style={{
-                  background: "#184571",
+                  background: "#13315C",
                   border: "1px solid rgba(255,255,255,0.1)",
                 }}
                 aria-label="Previous"
@@ -175,7 +170,7 @@ export function Testimonials() {
               </button>
               <button
                 onClick={() => setCurrent((c) => (c + 1) % TESTIMONIALS.length)}
-                className="w-10 h-10 rounded-xl flex items-center justify-center text-white bg-[#e17622] hover:bg-[#f0913c] transition-colors shadow-lg"
+                className="w-10 h-10 rounded-xl flex items-center justify-center text-white bg-[#F58B00] hover:bg-[#f0913c] transition-colors shadow-lg"
                 style={{ boxShadow: "0 4px 16px rgba(225,118,34,0.3)" }}
                 aria-label="Next"
               >

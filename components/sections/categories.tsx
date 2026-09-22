@@ -62,7 +62,7 @@ export function ProductCategories() {
       id="categories"
       ref={ref}
       className="py-28 lg:py-36"
-      style={{ background: "#184571" }}
+      style={{ background: "#13315C" }}
     >
       <div className="max-w-7xl mx-auto px-6">
         <motion.div
@@ -99,7 +99,7 @@ export function ProductCategories() {
                 className="w-12 h-12 rounded-xl flex items-center justify-center mb-3 transition-all duration-300 group-hover:scale-110"
                 style={{ background: "rgba(225,118,34,0.1)" }}
               >
-                <Icon size={22} className="text-[#e17622]" />
+                <Icon size={22} className="text-[#F58B00]" />
               </div>
               <p className="text-white/65 text-xs font-semibold leading-tight group-hover:text-white/90 transition-colors">
                 {label}

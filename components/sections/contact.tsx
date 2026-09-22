@@ -69,7 +69,7 @@ export function Contact() {
       id="contact"
       ref={ref}
       className="py-28 lg:py-36"
-      style={{ background: "#184571" }}
+      style={{ background: "#13315C" }}
     >
       <div className="max-w-7xl mx-auto px-6">
         <motion.div
@@ -96,27 +96,21 @@ export function Contact() {
               {
                 icon: Phone,
                 title: "Phone & WhatsApp",
-                value: "+1 (555) 123-4567",
-                sub: "Mon–Sat, 9am–8pm EST",
+                value: "+923234254200",
+                sub: "Mon–Sat, 9am–9pm PKT",
               },
               {
                 icon: Mail,
                 title: "Email Support",
-                value: "hello@ecommotive.com",
-                sub: "We reply within 2 hours",
+                value: "support@ecommotive.com",
+                sub: "We reply within 1 hour",
               },
-              {
-                icon: MapPin,
-                title: "Headquarters",
-                value: "Dubai, UAE",
-                sub: "Offices in China, UK & USA",
-              },
-              {
-                icon: Calendar,
-                title: "Book a Strategy Call",
-                value: "30-min Session",
-                sub: "No pitch — just pure value",
-              },
+              // {
+              //   icon: MapPin,
+              //   title: "Headquarters",
+              //   value: "Dubai, UAE",
+              //   sub: "Offices in China, UK & USA",
+              // },
             ].map(({ icon: Icon, title, value, sub }) => (
               <div
                 key={title}
@@ -130,7 +124,7 @@ export function Contact() {
                   className="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0"
                   style={{ background: "rgba(225,118,34,0.1)" }}
                 >
-                  <Icon size={20} className="text-[#e17622]" />
+                  <Icon size={20} className="text-[#F58B00]" />
                 </div>
                 <div>
                   <p className="text-white/45 text-xs font-semibold uppercase tracking-wider mb-1">
@@ -161,10 +155,7 @@ export function Contact() {
                 >
                   <Check size={32} className="text-green-400" />
                 </div>
-                <h3
-                  className="text-white font-bold text-2xl mb-2"
-                  style={{ fontFamily: "Outfit, sans-serif" }}
-                >
+                <h3 className="text-white font-bold text-2xl mb-2">
                   Message Sent!
                 </h3>
                 <p className="text-white/50">
@@ -243,7 +234,7 @@ export function Contact() {
                 </div>
                 <button
                   type="submit"
-                  className="w-full py-4 bg-[#e17622] hover:bg-[#f0913c] text-white font-bold rounded-xl transition-all duration-300 hover:-translate-y-0.5"
+                  className="w-full py-4 bg-[#F58B00] hover:bg-[#f0913c] text-white font-bold rounded-xl transition-all duration-300 hover:-translate-y-0.5"
                   style={{ boxShadow: "0 8px 24px rgba(225,118,34,0.25)" }}
                 >
                   Send Message

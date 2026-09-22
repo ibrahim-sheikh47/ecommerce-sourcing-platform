@@ -76,7 +76,7 @@ export function Pricing() {
             title="Plans That"
             highlight="Scale With You"
             subtitle="No hidden fees, no surprises. Pick the plan that matches your stage and grow into the next."
-            titleColor="text-[#184571]"
+            titleColor="text-[#13315C]"
             subtitleColor="text-[#555]"
           />
         </motion.div>
@@ -86,8 +86,7 @@ export function Pricing() {
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6, delay: 0.2 }}
           className="flex items-center justify-center gap-4 mb-12"
-        >
-        </motion.div>
+        ></motion.div>
 
         <motion.div
           variants={stagger}
@@ -109,34 +108,31 @@ export function Pricing() {
                 style={
                   highlight
                     ? {
-                        background: "#e17622",
-                        borderColor: "#e17622",
+                        background: "#F58B00",
+                        borderColor: "#F58B00",
                         boxShadow: "0 24px 64px rgba(225,118,34,0.25)",
                       }
                     : {
-                        background: "#184571",
+                        background: "#13315C",
                         borderColor: "rgba(255,255,255,0.07)",
                       }
                 }
               >
                 {highlight && (
                   <div className="absolute -top-3.5 left-1/2 -translate-x-1/2">
-                    <span className="px-4 py-1.5 bg-white text-[#e17622] text-xs font-black rounded-full uppercase tracking-wider shadow-lg">
+                    <span className="px-4 py-1.5 bg-white text-[#F58B00] text-xs font-black rounded-full uppercase tracking-wider shadow-lg">
                       Most Popular
                     </span>
                   </div>
                 )}
                 <div className="mb-6">
                   <p
-                    className={`text-sm font-bold uppercase tracking-wider mb-2 ${highlight ? "text-white/70" : "text-[#e17622]"}`}
+                    className={`text-sm font-bold uppercase tracking-wider mb-2 ${highlight ? "text-white/70" : "text-[#F58B00]"}`}
                   >
                     {name}
                   </p>
                   <div className="flex items-end gap-1 mb-2">
-                    <span
-                      className="font-black text-5xl tracking-tight text-white"
-                      style={{ fontFamily: "Outfit, sans-serif" }}
-                    >
+                    <span className="font-black text-5xl tracking-tight text-white">
                       ${annual ? ann : monthly}
                     </span>
                     <span
@@ -165,7 +161,7 @@ export function Pricing() {
                         <Check
                           size={11}
                           className={
-                            highlight ? "text-white" : "text-[#e17622]"
+                            highlight ? "text-white" : "text-[#F58B00]"
                           }
                         />
                       </div>
@@ -179,7 +175,7 @@ export function Pricing() {
                 </ul>
                 <a
                   href="#consultation"
-                  className={`block w-full text-center py-3.5 rounded-xl font-bold text-sm transition-all duration-300 hover:-translate-y-0.5 ${highlight ? "bg-white text-[#e17622] hover:bg-white/90" : "text-[#e17622]"}`}
+                  className={`block w-full text-center py-3.5 rounded-xl font-bold text-sm transition-all duration-300 hover:-translate-y-0.5 ${highlight ? "bg-white text-[#F58B00] hover:bg-white/90" : "text-[#F58B00]"}`}
                   style={
                     highlight
                       ? {}

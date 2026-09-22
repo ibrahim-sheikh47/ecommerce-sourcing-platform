@@ -70,7 +70,7 @@ export function Features() {
             title="The Ecommotive"
             highlight="Advantage"
             subtitle="Four pillars that separate our clients from the competition. Not promises — proven systems delivering consistent results."
-            titleColor="text-blue-900"
+            titleColor="text-[#13315C]"
             subtitleColor="text-black"
           />
         </motion.div>
@@ -99,8 +99,7 @@ export function Features() {
                   <div
                     className="absolute inset-0 pointer-events-none"
                     style={{
-                      background:
-                        "#184571",
+                      background: "#13315C",
                     }}
                   />
                   <div className="relative flex flex-col items-center text-center p-8">
@@ -111,10 +110,10 @@ export function Features() {
                         borderColor: "rgba(225,118,34,0.2)",
                       }}
                     >
-                      <Icon size={44} className="text-[#e17622]" />
+                      <Icon size={44} className="text-[#F58B00]" />
                     </div>
                     <span
-                      className="px-3 py-1.5 rounded-full text-[#e17622] text-xs font-bold uppercase tracking-wider"
+                      className="px-3 py-1.5 rounded-full text-[#F58B00] text-xs font-bold uppercase tracking-wider"
                       style={{
                         background: "rgba(225,118,34,0.12)",
                         border: "1px solid rgba(225,118,34,0.2)",
@@ -133,14 +132,11 @@ export function Features() {
                     border: "1px solid rgba(225,118,34,0.15)",
                   }}
                 >
-                  <span className="text-[#e17622] text-xs font-bold uppercase tracking-wider">
+                  <span className="text-[#F58B00] text-xs font-bold uppercase tracking-wider">
                     Feature {String(i + 1).padStart(2, "0")}
                   </span>
                 </div>
-                <h3
-                  className="font-black text-3xl lg:text-4xl text-[#184571] mb-5 leading-tight tracking-tight"
-                  style={{ fontFamily: "Outfit, sans-serif" }}
-                >
+                <h3 className="font-black text-3xl lg:text-4xl text-[#13315C] mb-5 leading-tight tracking-tight">
                   {title}
                 </h3>
                 <p className="text-[#555] text-lg leading-relaxed">{desc}</p>

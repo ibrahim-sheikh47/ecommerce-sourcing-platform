@@ -91,25 +91,17 @@ export function About() {
           <div
             className="absolute -top-5 -right-5 rounded-2xl px-5 py-4 shadow-2xl"
             style={{
-              background: "#e17622",
+              background: "#F58B00",
               boxShadow: "0 16px 40px rgba(225,118,34,0.35)",
             }}
           >
-            <p
-              className="text-white font-black text-3xl leading-none"
-              style={{ fontFamily: "Outfit, sans-serif" }}
-            >
-              6+
-            </p>
+            <p className="text-white font-black text-3xl leading-none">6+</p>
             <p className="text-white text-xs font-medium mt-1">
               Years in Business
             </p>
           </div>
           <div className="absolute -bottom-5 -left-5 border border-black/10 rounded-2xl px-5 py-4 shadow-xl bg-white">
-            <p
-              className="text-[#e17622] font-black text-3xl leading-none"
-              style={{ fontFamily: "Outfit, sans-serif" }}
-            >
+            <p className="text-[#F58B00] font-black text-3xl leading-none">
               500+
             </p>
             <p className="text-black text-xs font-medium mt-1">
@@ -131,17 +123,16 @@ export function About() {
               borderColor: "rgba(225,118,34,0.2)",
             }}
           >
-            <span className="text-[#e17622] text-sm font-semibold">
+            <span className="text-[#F58B00] text-sm font-semibold">
               Our Story
             </span>
           </motion.div>
           <motion.h2
             variants={fadeUp}
-            className="font-black text-4xl lg:text-5xl text-[#184571] mb-5 leading-tight tracking-tight"
-            style={{ fontFamily: "Outfit, sans-serif" }}
+            className="font-black text-4xl lg:text-5xl text-[#13315C] mb-5 leading-tight tracking-tight"
           >
             Built by Sellers,{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#e17622] to-[#f0b060]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#F58B00] to-[#f0b060]">
               For Sellers.
             </span>
           </motion.h2>
@@ -182,7 +173,7 @@ export function About() {
                   className="w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0"
                   style={{ background: "rgba(225,118,34,0.12)" }}
                 >
-                  <Icon size={16} className="text-[#e17622]" />
+                  <Icon size={16} className="text-[#F58B00]" />
                 </div>
                 <span className="text-black/75 text-sm font-medium">
                   {label}
@@ -192,7 +183,7 @@ export function About() {
           </motion.div>
           <motion.div
             variants={fadeUp}
-            className="mt-8 hover:bg-[#184571] text-[#e17622] hover:text-[#fff] w-max rounded-full p-3 px-5"
+            className="mt-8 hover:bg-[#13315C] text-[#F58B00] hover:text-[#fff] w-max rounded-full p-3 px-5"
           >
             <a
               href="#services"

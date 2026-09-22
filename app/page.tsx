@@ -11,23 +11,25 @@ import { FAQ } from "@/components/sections/faq";
 import { Contact } from "@/components/sections/contact";
 import { Consultation } from "@/components/sections/consultation";
 import { Footer } from "@/components/sections/footer";
+import WhatsAppFloat from "../components/WhatsappFloat";
 
 export default function App() {
   return (
     <div style={{ fontFamily: "DM Sans, sans-serif" }}>
-      <style>{`html { scroll-behavior: smooth; } ::-webkit-scrollbar { width: 6px; } ::-webkit-scrollbar-track { background: #08182d; } ::-webkit-scrollbar-thumb { background: #184571; border-radius: 3px; } ::-webkit-scrollbar-thumb:hover { background: #e17622; }`}</style>
+      <style>{`html { scroll-behavior: smooth; } ::-webkit-scrollbar { width: 6px; } ::-webkit-scrollbar-track { background: #08182d; } ::-webkit-scrollbar-thumb { background: #13315C; border-radius: 3px; } ::-webkit-scrollbar-thumb:hover { background: #F58B00; }`}</style>
+      <WhatsAppFloat />
       <Navbar />
       <Hero />
-      <Services />
       <About />
+      <Services />
       <Features />
-      <ProductCategories />
+      {/* <ProductCategories /> */}
       <Testimonials />
-      <Pricing />
+      {/* <Pricing /> */}
       <Stats />
       <FAQ />
       <Contact />
-      <Consultation />
+      {/* <Consultation /> */}
       <Footer />
     </div>
   );

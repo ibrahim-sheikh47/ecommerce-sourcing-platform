@@ -51,11 +51,11 @@ export function SectionHeader({
   title,
   highlight,
   subtitle,
-  tagColor = "#e17622",
+  tagColor = "#F58B00",
   tagBgColor = "rgba(225,118,34,0.1)",
   tagBorderColor = "rgba(225,118,34,0.2)",
   titleColor = "text-white",
-  highlightGradientFrom = "#e17622",
+  highlightGradientFrom = "#F58B00",
   highlightGradientTo = "#f0b060",
   subtitleColor = "text-white/55",
 }: SectionHeaderProps) {
@@ -72,7 +72,9 @@ export function SectionHeader({
           {tag}
         </span>
       </div>
-      <h2 className={`font-black text-4xl lg:text-5xl mb-5 leading-tight tracking-tight ${titleColor}`}>
+      <h2
+        className={`font-black text-4xl lg:text-5xl mb-5 leading-tight tracking-tight ${titleColor}`}
+      >
         {title}{" "}
         <span
           className="text-transparent bg-clip-text bg-gradient-to-r"
@@ -85,7 +87,9 @@ export function SectionHeader({
           {highlight}
         </span>
       </h2>
-      <p className={`text-lg max-w-2xl mx-auto leading-relaxed font-light ${subtitleColor}`}>
+      <p
+        className={`text-lg max-w-2xl mx-auto leading-relaxed font-light ${subtitleColor}`}
+      >
         {subtitle}
       </p>
     </div>

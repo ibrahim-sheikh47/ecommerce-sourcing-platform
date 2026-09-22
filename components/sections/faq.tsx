@@ -78,8 +78,8 @@ export function FAQ() {
             title="Common"
             highlight="Questions"
             subtitle="Everything you need to know before getting started. Can not find your answer? Just ask us directly."
-            tagColor="#e17622"
-            titleColor="text-[#184571]"
+            tagColor="#F58B00"
+            titleColor="text-[#13315C]"
             subtitleColor="text-[#333]"
           />
         </motion.div>
@@ -97,7 +97,7 @@ export function FAQ() {
               custom={i}
               className="rounded-2xl overflow-hidden border"
               style={{
-                background: "#184571",
+                background: "#13315C",
                 borderColor: "rgba(255,255,255,0.06)",
               }}
             >
@@ -117,7 +117,7 @@ export function FAQ() {
                   className={`w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 transition-transform duration-300 ${open === i ? "rotate-45" : ""}`}
                   style={{ background: "rgba(225,118,34,0.12)" }}
                 >
-                  <Plus size={14} className="text-[#e17622]" />
+                  <Plus size={14} className="text-[#F58B00]" />
                 </div>
               </button>
               <AnimatePresence>

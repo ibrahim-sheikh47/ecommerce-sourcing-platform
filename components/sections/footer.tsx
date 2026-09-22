@@ -1,66 +1,13 @@
-"use client";
-import { useEffect, useRef, useState } from "react";
-import { AnimatePresence, motion, useInView } from "motion/react";
-import {
-  ArrowRight,
-  Award,
-  BarChart2,
-  Calendar,
-  Check,
-  ChevronLeft,
-  ChevronRight,
-  DollarSign,
-  Dumbbell,
-  Gift,
-  Globe,
-  Headphones,
-  Heart,
-  Home,
-  Leaf,
-  Mail,
-  MapPin,
-  Menu,
-  Monitor,
-  Package,
-  Phone,
-  Plus,
-  ShoppingBag,
-  Smartphone,
-  Star,
-  Target,
-  TrendingUp,
-  Truck,
-  Users,
-  X,
-  Zap,
-  Shield,
-  Gem,
-  Activity,
-  Box,
-  Tag,
-} from "lucide-react";
-import { fadeUp, stagger, SectionHeader, useCounter } from "./common";
-import {
-  SERVICES,
-  FEATURES,
-  CATEGORIES,
-  TESTIMONIALS,
-  PLANS,
-  FAQS,
-  STATS,
-  NAV,
-} from "@/lib/ecommotive-data";
-
 // ─── Footer ────────────────────────────────────────────────────────────────
 
 export function Footer() {
   return (
-    <footer className="py-16 border-t" style={{ background: "#e17622" }}>
+    <footer className="py-16 border-t bg-[#13315C]">
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid grid-cols-2 lg:grid-cols-5 gap-10 mb-12">
           <div className="col-span-2">
-            <a href="#" className="flex items-center gap-2.5 mb-5">
-              LOGO
+            <a href="#" className="flex items-center w-28 h-28 bg-white rounded  gap-2.5 mb-5">
+              <img className="object-cover" src="/logo.png" alt="" />
             </a>
             <p className="text-white text-sm leading-relaxed max-w-xs mb-6">
               Your end-to-end ecommerce sourcing and growth partner. Trusted by

@@ -10,13 +10,34 @@ export function Hero() {
     <section
       className="relative min-h-screen flex items-center justify-center overflow-hidden"
       // T0D0: ADD G1ASS EFFECT
-      style={{
-        background:
-          "#18457130",
-      }}
     >
-      {/* Background Effects */}
-      <div className="absolute inset-0 pointer-events-none">
+      {/* Background Video */}
+      <video
+        autoPlay
+        muted
+        loop
+        playsInline
+        className="absolute inset-0 w-full h-full object-cover"
+        style={{ zIndex: 0 }}
+      >
+        <source src="/video.mp4" type="video/mp4" />
+        {/* Add more <source> tags for other formats if needed */}
+      </video>
+
+      {/* Overlay to maintain contrast */}
+      <div
+        className="absolute inset-0"
+        style={{
+          background: "rgba(24, 69, 113, 0.5)", // adjust opacity as needed
+          zIndex: 1,
+        }}
+      />
+
+      {/* Background Effects (glows, grid) */}
+      <div
+        className="absolute inset-0 pointer-events-none"
+        style={{ zIndex: 2 }}
+      >
         <div
           className="absolute top-0 left-1/4 w-[500px] h-[500px] rounded-full blur-[150px]"
           style={{ background: "rgba(24,69,113,0.55)" }}
@@ -47,8 +68,8 @@ export function Hero() {
             borderColor: "rgba(225,118,34,0.25)",
           }}
         >
-          <span className="w-2 h-2 rounded-full bg-[#e17622] animate-pulse" />
-          <span className="text-[#e17622] text-sm font-semibold tracking-wide">
+          <span className="w-2 h-2 rounded-full bg-[#F58B00] animate-pulse" />
+          <span className="text-[#F58B00] text-sm font-semibold tracking-wide">
             Amazon & eBay Account Specialists
           </span>
         </motion.div>
@@ -65,7 +86,7 @@ export function Hero() {
         >
           Get Back Online.
           <br />
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#e17622] via-[#f0913c] to-[#f0b060]">
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#F58B00] via-[#f0913c] to-[#f0b060]">
             Build With Confidence.
           </span>
           <br />
@@ -92,7 +113,7 @@ export function Hero() {
         >
           <a
             href="#services"
-            className="group inline-flex items-center gap-2 px-8 py-4 bg-[#e17622] hover:bg-[#f0913c] text-white font-bold rounded-xl shadow-2xl transition-all duration-300 hover:-translate-y-1"
+            className="group inline-flex items-center gap-2 px-8 py-4 bg-[#F58B00] hover:bg-[#f0913c] text-white font-bold rounded-xl shadow-2xl transition-all duration-300 hover:-translate-y-1"
             style={{ boxShadow: "0 8px 32px rgba(225,118,34,0.3)" }}
           >
             Explore Services{" "}
@@ -136,8 +157,8 @@ export function Hero() {
                 <Star
                   key={i}
                   size={13}
-                  fill="#e17622"
-                  className="text-[#e17622]"
+                  fill="#F58B00"
+                  className="text-[#F58B00]"
                 />
               ))}
               <span className="text-white/60 text-sm ml-1.5">5.0</span>
@@ -155,6 +176,7 @@ export function Hero() {
         animate={{ opacity: 1 }}
         transition={{ delay: 1.5 }}
         className="absolute bottom-8 left-1/2 -translate-x-1/2"
+        style={{ zIndex: 10 }}
       >
         <motion.div
           animate={{ y: [0, 8, 0] }}
@@ -162,7 +184,7 @@ export function Hero() {
           className="w-5 h-9 rounded-full flex items-start justify-center pt-1.5"
           style={{ border: "2px solid rgba(255,255,255,0.15)" }}
         >
-          <div className="w-1 h-2.5 bg-[#e17622] rounded-full" />
+          <div className="w-1 h-2.5 bg-[#F58B00] rounded-full" />
         </motion.div>
       </motion.div>
     </section>

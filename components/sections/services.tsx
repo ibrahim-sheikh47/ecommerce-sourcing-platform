@@ -62,7 +62,7 @@ export function Services() {
       id="services"
       ref={ref}
       className="py-28 lg:py-36"
-      style={{ background: "#184571" }}
+      style={{ background: "#13315C" }}
     >
       <div className="max-w-7xl mx-auto px-6">
         <motion.div
@@ -111,16 +111,11 @@ export function Services() {
                     borderColor: "rgba(225,118,34,0.15)",
                   }}
                 >
-                  <Icon size={22} className="text-[#e17622]" />
+                  <Icon size={22} className="text-[#F58B00]" />
                 </div>
-                <h3
-                  className="font-bold text-xl text-white mb-3"
-                  style={{ fontFamily: "Outfit, sans-serif" }}
-                >
-                  {title}
-                </h3>
+                <h3 className="font-bold text-xl text-white mb-3">{title}</h3>
                 <p className="text-white/50 leading-relaxed text-sm">{desc}</p>
-                <div className="mt-5 flex items-center gap-2 text-[#e17622] text-sm font-semibold opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                <div className="mt-5 flex items-center gap-2 text-[#F58B00] text-sm font-semibold opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                   <span>Learn more</span>
                   <ArrowRight size={14} />
                 </div>
