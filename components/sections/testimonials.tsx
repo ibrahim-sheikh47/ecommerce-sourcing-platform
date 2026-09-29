@@ -1,55 +1,9 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useInView } from "motion/react";
-import {
-  ArrowRight,
-  Award,
-  BarChart2,
-  Calendar,
-  Check,
-  ChevronLeft,
-  ChevronRight,
-  DollarSign,
-  Dumbbell,
-  Gift,
-  Globe,
-  Headphones,
-  Heart,
-  Home,
-  Leaf,
-  Mail,
-  MapPin,
-  Menu,
-  Monitor,
-  Package,
-  Phone,
-  Plus,
-  ShoppingBag,
-  Smartphone,
-  Star,
-  Target,
-  TrendingUp,
-  Truck,
-  Users,
-  X,
-  Zap,
-  Shield,
-  Gem,
-  Activity,
-  Box,
-  Tag,
-} from "lucide-react";
+import { ChevronLeft, ChevronRight, Star } from "lucide-react";
 import { fadeUp, stagger, SectionHeader, useCounter } from "./common";
-import {
-  SERVICES,
-  FEATURES,
-  CATEGORIES,
-  TESTIMONIALS,
-  PLANS,
-  FAQS,
-  STATS,
-  NAV,
-} from "@/lib/ecommotive-data";
+import { TESTIMONIALS } from "@/lib/ecommotive-data";
 
 // ─── Testimonials ──────────────────────────────────────────────────────────
 

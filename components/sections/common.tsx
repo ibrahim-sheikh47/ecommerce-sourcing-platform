@@ -1,5 +1,4 @@
-import { useEffect, useRef, useState } from "react";
-import { AnimatePresence, motion, useInView } from "motion/react";
+import { useEffect, useState } from "react";
 
 export const fadeUp = {
   hidden: { opacity: 0, y: 44 },

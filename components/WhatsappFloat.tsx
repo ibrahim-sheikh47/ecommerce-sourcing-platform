@@ -112,7 +112,7 @@ const WhatsAppFloat: React.FC = () => {
         >
           {/* Pulse background circle */}
           <motion.div
-            className="absolute inset-0 bg-green-500 rounded-full"
+            className="absolute inset-0 bg-green-500 rounded-full cursor-pointer"
             variants={pulseVariants}
             animate="animate"
             style={{

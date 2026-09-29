@@ -42,7 +42,7 @@ export function Footer() {
                 "Amazon Account Reinstatement",
                 "US LLC & UK LTD Formation",
                 "Virtual Banking Setup",
-                "Store Management",
+                "Amazon & eBay Store Management",
               ],
             },
           ].map(({ title, links }) => (
@@ -52,7 +52,7 @@ export function Footer() {
                 {links.map((l) => (
                   <li key={l}>
                     <a
-                      href="#"
+                      href="#services"
                       className="text-white text-sm hover:text-white/80 transition-colors"
                     >
                       {l}

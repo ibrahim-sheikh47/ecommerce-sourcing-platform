@@ -1,55 +1,9 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
-import { AnimatePresence, motion, useInView } from "motion/react";
-import {
-  ArrowRight,
-  Award,
-  BarChart2,
-  Calendar,
-  Check,
-  ChevronLeft,
-  ChevronRight,
-  DollarSign,
-  Dumbbell,
-  Gift,
-  Globe,
-  Headphones,
-  Heart,
-  Home,
-  Leaf,
-  Mail,
-  MapPin,
-  Menu,
-  Monitor,
-  Package,
-  Phone,
-  Plus,
-  ShoppingBag,
-  Smartphone,
-  Star,
-  Target,
-  TrendingUp,
-  Truck,
-  Users,
-  X,
-  Zap,
-  Shield,
-  Gem,
-  Activity,
-  Box,
-  Tag,
-} from "lucide-react";
-import { fadeUp, stagger, SectionHeader, useCounter } from "./common";
-import {
-  SERVICES,
-  FEATURES,
-  CATEGORIES,
-  TESTIMONIALS,
-  PLANS,
-  FAQS,
-  STATS,
-  NAV,
-} from "@/lib/ecommotive-data";
+import { useRef, useState } from "react";
+import { motion, useInView } from "motion/react";
+import { Check } from "lucide-react";
+import { fadeUp, stagger, SectionHeader } from "./common";
+import { PLANS } from "@/lib/ecommotive-data";
 
 // ─── Pricing ───────────────────────────────────────────────────────────────
 
@@ -59,11 +13,7 @@ export function Pricing() {
   const [annual, setAnnual] = useState(false);
 
   return (
-    <section
-      id="pricing"
-      ref={ref}
-      className="py-28 lg:py-36"
-    >
+    <section id="pricing" ref={ref} className="py-28 lg:py-36">
       <div className="max-w-7xl mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
