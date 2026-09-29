@@ -41,10 +41,6 @@ export const metadata: Metadata = {
     follow: true,
     googleBot: { index: true, follow: true },
   },
-  verification: {
-    // Paste the code from Google Search Console (HTML tag method)
-    google: 'PASTE_YOUR_GOOGLE_VERIFICATION_CODE',
-  },
   openGraph: {
     title: 'Ecommotive — Amazon & eBay Account Specialists',
     description:
