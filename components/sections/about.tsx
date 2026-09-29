@@ -140,7 +140,7 @@ export function About() {
             variants={fadeUp}
             className="text-black/55 text-lg leading-relaxed mb-5"
           >
-            Ecommotive was founded in 2018 by ecommerce entrepreneurs frustrated
+            Ecommotive was founded in 2020 by ecommerce entrepreneurs frustrated
             by unreliable suppliers, opaque pricing, and agencies that promised
             the world but delivered mediocrity.
           </motion.p>

@@ -15,8 +15,18 @@ import WhatsAppFloat from "../components/WhatsappFloat";
 
 export default function App() {
   return (
-    <div style={{ fontFamily: "DM Sans, sans-serif" }}>
-      <style>{`html { scroll-behavior: smooth; } ::-webkit-scrollbar { width: 6px; } ::-webkit-scrollbar-track { background: #08182d; } ::-webkit-scrollbar-thumb { background: #13315C; border-radius: 3px; } ::-webkit-scrollbar-thumb:hover { background: #F58B00; }`}</style>
+    <div
+      className="w-full max-w-full overflow-x-clip"
+      style={{ fontFamily: "DM Sans, sans-serif" }}
+    >
+      <style>{`
+        html, body { max-width: 100%; overflow-x: clip; }
+        html { scroll-behavior: smooth; }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #08182d; }
+        ::-webkit-scrollbar-thumb { background: #13315C; border-radius: 3px; }
+        ::-webkit-scrollbar-thumb:hover { background: #F58B00; }
+      `}</style>
       <WhatsAppFloat />
       <Navbar />
       <Hero />

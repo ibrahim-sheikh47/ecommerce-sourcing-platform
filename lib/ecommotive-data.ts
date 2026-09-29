@@ -3,8 +3,6 @@ export const NAV = [
   { label: "About", href: "#about" },
   { label: "Services", href: "#services" },
   { label: "Features", href: "#features" },
-  { label: "Categories", href: "#categories" },
-  { label: "Pricing", href: "#pricing" },
   { label: "FAQ", href: "#faq" },
   { label: "Contact", href: "#contact" },
 ];

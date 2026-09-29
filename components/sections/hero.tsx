@@ -122,15 +122,15 @@ export function Hero() {
               className="group-hover:translate-x-1 transition-transform"
             />
           </a>
-          <a
-            href="#consultation"
+           <a
+            href="#contact"
             className="inline-flex items-center gap-2 px-8 py-4 border text-white font-bold rounded-xl transition-all duration-300 hover:-translate-y-1"
             style={{
               background: "rgba(255,255,255,0.05)",
               borderColor: "rgba(255,255,255,0.12)",
             }}
           >
-            Book $10 Consultation
+            Book Free Consultation
           </a>
         </motion.div>
 
@@ -170,23 +170,6 @@ export function Hero() {
         </motion.div>
       </div>
 
-      {/* Scroll Indicator */}
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 1.5 }}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2"
-        style={{ zIndex: 10 }}
-      >
-        <motion.div
-          animate={{ y: [0, 8, 0] }}
-          transition={{ duration: 1.5, repeat: Infinity }}
-          className="w-5 h-9 rounded-full flex items-start justify-center pt-1.5"
-          style={{ border: "2px solid rgba(255,255,255,0.15)" }}
-        >
-          <div className="w-1 h-2.5 bg-[#F58B00] rounded-full" />
-        </motion.div>
-      </motion.div>
     </section>
   );
 }

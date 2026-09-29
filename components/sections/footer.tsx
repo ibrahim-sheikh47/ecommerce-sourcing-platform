@@ -6,14 +6,17 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid grid-cols-2 lg:grid-cols-5 gap-10 mb-12">
           <div className="col-span-2">
-            <a href="#" className="flex items-center w-28 h-28 bg-white rounded  gap-2.5 mb-5">
+            <a
+              href="#"
+              className="flex items-center w-28 h-28 bg-white rounded  gap-2.5 mb-5"
+            >
               <img className="object-cover" src="/logo.png" alt="" />
             </a>
             <p className="text-white text-sm leading-relaxed max-w-xs mb-6">
               Your end-to-end ecommerce sourcing and growth partner. Trusted by
-              500+ sellers across 50 countries since 2018.
+              500+ sellers across 50 countries since 2020.
             </p>
-            <div className="flex gap-3">
+            {/* <div className="flex gap-3">
               {["LI", "TW", "IG", "YT"].map((s) => (
                 <div
                   key={s}
@@ -26,7 +29,7 @@ export function Footer() {
                   {s}
                 </div>
               ))}
-            </div>
+            </div> */}
           </div>
           {[
             {
@@ -36,15 +39,11 @@ export function Footer() {
             {
               title: "Services",
               links: [
-                "Global Sourcing",
-                "Brand Building",
-                "Logistics",
+                "Amazon Account Reinstatement",
+                "US LLC & UK LTD Formation",
+                "Virtual Banking Setup",
                 "Store Management",
               ],
-            },
-            {
-              title: "Resources",
-              links: ["Blog", "Case Studies", "Sourcing Guide", "FAQ"],
             },
           ].map(({ title, links }) => (
             <div key={title}>

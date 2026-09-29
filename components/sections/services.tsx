@@ -85,12 +85,14 @@ export function Services() {
           className="grid md:grid-cols-2 lg:grid-cols-3 gap-6"
         >
           {SERVICES.map(({ icon: Icon, title, desc }, i) => (
-            <motion.div
+            <motion.a
+            href="#contact"
+
               key={title}
               variants={fadeUp}
               custom={i}
               whileHover={{ y: -6, scale: 1.02 }}
-              className="group relative p-7 rounded-3xl border overflow-hidden cursor-default transition-all duration-300"
+              className="group relative p-7 rounded-3xl border overflow-hidden cursor-default transition-all duration-300 cursor-pointer"
               style={{
                 background: "#0d254090",
                 borderColor: "rgba(255,255,255,0.06)",
@@ -120,7 +122,7 @@ export function Services() {
                   <ArrowRight size={14} />
                 </div>
               </div>
-            </motion.div>
+            </motion.a>
           ))}
         </motion.div>
       </div>
