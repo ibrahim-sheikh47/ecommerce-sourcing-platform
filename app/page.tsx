@@ -12,6 +12,7 @@ import { Contact } from "@/components/sections/contact";
 import { Consultation } from "@/components/sections/consultation";
 import { Footer } from "@/components/sections/footer";
 import WhatsAppFloat from "../components/WhatsappFloat";
+import { Reveal } from "@/components/reveal";
 
 export default function App() {
   return (
@@ -30,17 +31,17 @@ export default function App() {
       <WhatsAppFloat />
       <Navbar />
       <Hero />
-      <About />
-      <Services />
-      <Features />
+      <Reveal><About /></Reveal>
+      <Reveal><Services /></Reveal>
+      <Reveal><Features /></Reveal>
       {/* <ProductCategories /> */}
-      <Testimonials />
+      <Reveal><Testimonials /></Reveal>
       {/* <Pricing /> */}
-      <Stats />
-      <FAQ />
-      <Contact />
+      <Reveal><Stats /></Reveal>
+      <Reveal><FAQ /></Reveal>
+      <Reveal><Contact /></Reveal>
       {/* <Consultation /> */}
-      <Footer />
+      <Reveal y={30}><Footer /></Reveal>
     </div>
   );
 }
