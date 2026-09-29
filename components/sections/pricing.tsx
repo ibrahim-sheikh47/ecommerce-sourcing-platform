@@ -63,7 +63,6 @@ export function Pricing() {
       id="pricing"
       ref={ref}
       className="py-28 lg:py-36"
-      style={{ background: "#f5f5f5" }}
     >
       <div className="max-w-7xl mx-auto px-6">
         <motion.div

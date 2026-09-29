@@ -71,9 +71,6 @@ export function Testimonials() {
       id="testimonials"
       ref={ref}
       className="py-28 lg:py-36 relative overflow-hidden"
-      style={{
-        background: "#f5f5f5",
-      }}
     >
       <div
         className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[400px] rounded-full blur-[130px] pointer-events-none"

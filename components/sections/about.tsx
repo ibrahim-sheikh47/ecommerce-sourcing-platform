@@ -61,7 +61,7 @@ export function About() {
     <section
       id="about"
       ref={ref}
-      className="py-28 lg:py-36 relative overflow-hidden bg-[#f5f5f5]"
+      className="py-28 lg:py-36 relative overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
         <motion.div

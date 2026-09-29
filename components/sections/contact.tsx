@@ -96,29 +96,30 @@ export function Contact() {
               {
                 icon: Phone,
                 title: "Phone & WhatsApp",
-                value: "+923234254200",
+                value: "+923234264200",
+                href: "tel:+923234264200",
                 sub: "Mon–Sat, 9am–9pm PKT",
               },
               {
                 icon: Mail,
                 title: "Email Support",
                 value: "support@ecommotive.com",
+                href: "mailto:support@ecommotive.com",
                 sub: "We reply within 1 hour",
               },
               // {
               //   icon: MapPin,
               //   title: "Headquarters",
               //   value: "Dubai, UAE",
+              //   href: "#",
               //   sub: "Offices in China, UK & USA",
               // },
-            ].map(({ icon: Icon, title, value, sub }) => (
-              <div
+            ].map(({ icon: Icon, title, value, href, sub }) => (
+              <a
                 key={title}
-                className="flex items-start gap-4 p-5 rounded-2xl border"
-                style={{
-                  background: "#0d2540",
-                  borderColor: "rgba(255,255,255,0.05)",
-                }}
+                href={href}
+                className="flex items-start gap-4 p-5 rounded-2xl border border-white/5 hover:border-[#F58B00]/50 transition-colors duration-300"
+                style={{ background: "#0d2540" }}
               >
                 <div
                   className="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0"
@@ -126,14 +127,14 @@ export function Contact() {
                 >
                   <Icon size={20} className="text-[#F58B00]" />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <p className="text-white/45 text-xs font-semibold uppercase tracking-wider mb-1">
                     {title}
                   </p>
-                  <p className="text-white font-semibold">{value}</p>
+                  <p className="text-white font-semibold break-all hover:underline">{value}</p>
                   <p className="text-white/40 text-sm">{sub}</p>
                 </div>
-              </div>
+              </a>
             ))}
           </motion.div>
 

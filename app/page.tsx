@@ -17,14 +17,14 @@ import { Reveal } from "@/components/reveal";
 export default function App() {
   return (
     <div
-      className="w-full max-w-full overflow-x-clip"
+      className="w-full max-w-full overflow-x-clip bg-white"
       style={{ fontFamily: "DM Sans, sans-serif" }}
     >
       <style>{`
-        html, body { max-width: 100%; overflow-x: clip; }
+        html, body { max-width: 100%; overflow-x: clip; background: #ffffff; }
         html { scroll-behavior: smooth; }
         ::-webkit-scrollbar { width: 6px; }
-        ::-webkit-scrollbar-track { background: #08182d; }
+        ::-webkit-scrollbar-track { background: #ffffff; }
         ::-webkit-scrollbar-thumb { background: #13315C; border-radius: 3px; }
         ::-webkit-scrollbar-thumb:hover { background: #F58B00; }
       `}</style>
