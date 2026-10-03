@@ -55,14 +55,6 @@ export const metadata: Metadata = {
     description:
       "Reinstatement, custom POAs, LLC formation, and ongoing account health for Amazon and eBay sellers.",
   },
-  icons: {
-    icon: [
-      { url: "/logoo.png", media: "(prefers-color-scheme: light)" },
-      { url: "/logoo.png", media: "(prefers-color-scheme: dark)" },
-      { url: "/logoo.png", type: "image/png" },
-    ],
-    apple: "/logoo.png",
-  },
 };
 
 export const viewport: Viewport = {
@@ -81,7 +73,7 @@ const jsonLd = {
       "@id": `${SITE_URL}/#organization`,
       name: "Ecommotive",
       url: SITE_URL,
-      logo: `${SITE_URL}/logoo.png`,
+      logo: `${SITE_URL}/icon.png`,
       email: "support@ecommotive.com",
       telephone: "+923234264200",
       contactPoint: {
@@ -111,9 +103,6 @@ export default function RootLayout({
       lang="en"
       className={`${outfit.variable} ${inter.variable} bg-[#07111e]`}
     >
-      <head>
-        <link rel="canonical" href="https://www.ecommotive.com/" />
-      </head>
       <body className="antialiased bg-[#07111e]">
         <script
           type="application/ld+json"
