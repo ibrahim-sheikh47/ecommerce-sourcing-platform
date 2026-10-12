@@ -100,9 +100,8 @@ export function About() {
             variants={fadeUp}
             className="text-black/55 text-lg leading-relaxed mb-5"
           >
-            Ecommotive was founded in 2020 by ecommerce entrepreneurs frustrated
-            by unreliable suppliers, opaque pricing, and agencies that promised
-            the world but delivered mediocrity.
+            Ecommotive was founded in 2020 by ecommerce entrepreneurs Ameer Hamza & Abubakar Abid.
+            We help sellers worldwide launch and grow their Amazon and eBay businesses with complete support, including LLC and LTD formation and virtual bank account setup. From first-time sellers to 7-figure operators, our reputation rests on one principle: your success is our only metric.
           </motion.p>
           <motion.p
             variants={fadeUp}

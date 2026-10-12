@@ -238,7 +238,7 @@ export const STATS = [
     icon: Award,
   },
   {
-    value: 2,
+    value: 3,
     suffix: "",
     prefix: "",
     label: "Marketplaces supported",

@@ -80,45 +80,64 @@ export function Contact() {
             transition={{ duration: 0.8, delay: 0.1 }}
             className="space-y-5"
           >
-            {[
-              {
-                icon: Phone,
-                title: "Phone & WhatsApp",
-                value: "+923234264200",
-                href: "tel:+923234264200",
-                sub: "Mon–Sat, 9am–9pm PKT",
-              },
-              {
-                icon: Mail,
-                title: "Email Support",
-                value: "support@ecommotive.com",
-                href: "mailto:support@ecommotive.com",
-                sub: "We reply within 1 hour",
-              },
-            ].map(({ icon: Icon, title, value, href, sub }) => (
-              <a
-                key={title}
-                href={href}
-                className="flex items-start gap-4 p-5 rounded-2xl border border-white/5 hover:border-[#F58B00]/50 transition-colors duration-300"
-                style={{ background: "#0d2540" }}
+            {/* Phone card — two separate clickable numbers */}
+            <div
+              className="flex items-start gap-4 p-5 rounded-2xl border border-white/5 hover:border-[#F58B00]/50 transition-colors duration-300"
+              style={{ background: "#0d2540" }}
+            >
+              <div
+                className="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0"
+                style={{ background: "rgba(225,118,34,0.1)" }}
               >
-                <div
-                  className="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0"
-                  style={{ background: "rgba(225,118,34,0.1)" }}
+                <Phone size={20} className="text-[#F58B00]" />
+              </div>
+              <div className="min-w-0 ">
+                <p className="text-white/45 text-xs font-semibold uppercase tracking-wider mb-1">
+                  Phone & WhatsApp
+                </p>
+                <p className="flex items-center gap-3">
+                <a
+                  href="tel:+923234264200"
+                  className="block text-white font-semibold break-all hover:underline"
                 >
-                  <Icon size={20} className="text-[#F58B00]" />
-                </div>
-                <div className="min-w-0">
-                  <p className="text-white/45 text-xs font-semibold uppercase tracking-wider mb-1">
-                    {title}
-                  </p>
-                  <p className="text-white font-semibold break-all hover:underline">
-                    {value}
-                  </p>
-                  <p className="text-white/40 text-sm">{sub}</p>
-                </div>
-              </a>
-            ))}
+                  +923234264200
+                </a>
+                ,
+                <a
+                  href="tel:+923080004231"
+                  className="block text-white font-semibold break-all hover:underline"
+                >
+                  +923080004231
+                </a>
+                </p>
+                <p className="text-white/40 text-sm mt-1">
+                  Mon–Sat, 9am–9pm PKT
+                </p>
+              </div>
+            </div>
+
+            {/* Email card */}
+            <a
+              href="mailto:support@ecommotive.com"
+              className="flex items-start gap-4 p-5 rounded-2xl border border-white/5 hover:border-[#F58B00]/50 transition-colors duration-300"
+              style={{ background: "#0d2540" }}
+            >
+              <div
+                className="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0"
+                style={{ background: "rgba(225,118,34,0.1)" }}
+              >
+                <Mail size={20} className="text-[#F58B00]" />
+              </div>
+              <div className="min-w-0">
+                <p className="text-white/45 text-xs font-semibold uppercase tracking-wider mb-1">
+                  Email Support
+                </p>
+                <p className="text-white font-semibold break-all hover:underline">
+                  support@ecommotive.com
+                </p>
+                <p className="text-white/40 text-sm">We reply within 1 hour</p>
+              </div>
+            </a>
           </motion.div>
 
           <motion.div
