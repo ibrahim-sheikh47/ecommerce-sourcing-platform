@@ -1,12 +1,9 @@
 "use client";
 import { useRef, useState } from "react";
 import { motion, useInView } from "motion/react";
-import {
-  Check,
-  Mail,
-  Phone,
-} from "lucide-react";
-import {  SectionHeader } from "./common";
+import { Check, Mail, Phone, Loader2 } from "lucide-react";
+import { SectionHeader } from "./common";
+
 // ─── Contact ───────────────────────────────────────────────────────────────
 
 export function Contact() {
@@ -19,6 +16,41 @@ export function Contact() {
     message: "",
   });
   const [sent, setSent] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setSending(true);
+    setError(null);
+
+    try {
+      const res = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          access_key: process.env.NEXT_PUBLIC_WEB3FORMS_KEY,
+          name: form.name,
+          email: form.email,
+          subject: form.subject || "New contact message",
+          message: form.message,
+        }),
+      });
+
+      const data = await res.json();
+
+      if (data.success) {
+        setSent(true);
+        setForm({ name: "", email: "", subject: "", message: "" });
+      } else {
+        setError(data.message || "Something went wrong. Please try again.");
+      }
+    } catch {
+      setError("Network error. Please check your connection and try again.");
+    } finally {
+      setSending(false);
+    }
+  };
 
   return (
     <section
@@ -63,13 +95,6 @@ export function Contact() {
                 href: "mailto:support@ecommotive.com",
                 sub: "We reply within 1 hour",
               },
-              // {
-              //   icon: MapPin,
-              //   title: "Headquarters",
-              //   value: "Dubai, UAE",
-              //   href: "#",
-              //   sub: "Offices in China, UK & USA",
-              // },
             ].map(({ icon: Icon, title, value, href, sub }) => (
               <a
                 key={title}
@@ -87,7 +112,9 @@ export function Contact() {
                   <p className="text-white/45 text-xs font-semibold uppercase tracking-wider mb-1">
                     {title}
                   </p>
-                  <p className="text-white font-semibold break-all hover:underline">{value}</p>
+                  <p className="text-white font-semibold break-all hover:underline">
+                    {value}
+                  </p>
                   <p className="text-white/40 text-sm">{sub}</p>
                 </div>
               </a>
@@ -120,13 +147,7 @@ export function Contact() {
                 </p>
               </div>
             ) : (
-              <form
-                onSubmit={(e) => {
-                  e.preventDefault();
-                  setSent(true);
-                }}
-                className="space-y-4"
-              >
+              <form onSubmit={handleSubmit} className="space-y-4">
                 <div className="grid grid-cols-2 gap-4">
                   {(["name", "email"] as const).map((field) => (
                     <div key={field}>
@@ -136,6 +157,7 @@ export function Contact() {
                       <input
                         type={field === "email" ? "email" : "text"}
                         required
+                        disabled={sending}
                         value={form[field]}
                         onChange={(e) =>
                           setForm({ ...form, [field]: e.target.value })
@@ -143,7 +165,7 @@ export function Contact() {
                         placeholder={
                           field === "name" ? "John Smith" : "john@store.com"
                         }
-                        className="w-full rounded-xl px-4 py-3 text-white placeholder:text-white/25 focus:outline-none text-sm transition-all"
+                        className="w-full rounded-xl px-4 py-3 text-white placeholder:text-white/25 focus:outline-none text-sm transition-all disabled:opacity-60"
                         style={{
                           background: "rgba(255,255,255,0.05)",
                           border: "1px solid rgba(255,255,255,0.1)",
@@ -152,24 +174,27 @@ export function Contact() {
                     </div>
                   ))}
                 </div>
+
                 <div>
                   <label className="block text-white/50 text-xs font-semibold uppercase tracking-wider mb-2">
                     Subject
                   </label>
                   <input
                     type="text"
+                    disabled={sending}
                     value={form.subject}
                     onChange={(e) =>
                       setForm({ ...form, subject: e.target.value })
                     }
                     placeholder="How can we help?"
-                    className="w-full rounded-xl px-4 py-3 text-white placeholder:text-white/25 focus:outline-none text-sm"
+                    className="w-full rounded-xl px-4 py-3 text-white placeholder:text-white/25 focus:outline-none text-sm disabled:opacity-60"
                     style={{
                       background: "rgba(255,255,255,0.05)",
                       border: "1px solid rgba(255,255,255,0.1)",
                     }}
                   />
                 </div>
+
                 <div>
                   <label className="block text-white/50 text-xs font-semibold uppercase tracking-wider mb-2">
                     Message
@@ -177,24 +202,38 @@ export function Contact() {
                   <textarea
                     required
                     rows={5}
+                    disabled={sending}
                     value={form.message}
                     onChange={(e) =>
                       setForm({ ...form, message: e.target.value })
                     }
                     placeholder="Tell us about your business and what you need..."
-                    className="w-full rounded-xl px-4 py-3 text-white placeholder:text-white/25 focus:outline-none text-sm resize-none"
+                    className="w-full rounded-xl px-4 py-3 text-white placeholder:text-white/25 focus:outline-none text-sm resize-none disabled:opacity-60"
                     style={{
                       background: "rgba(255,255,255,0.05)",
                       border: "1px solid rgba(255,255,255,0.1)",
                     }}
                   />
                 </div>
+
+                {error && (
+                  <p className="text-red-400 text-sm text-center">{error}</p>
+                )}
+
                 <button
                   type="submit"
-                  className="w-full py-4 bg-[#F58B00] hover:bg-[#f0913c] text-white font-bold rounded-xl transition-all duration-300 hover:-translate-y-0.5"
+                  disabled={sending}
+                  className="w-full py-4 bg-[#F58B00] hover:bg-[#f0913c] text-white font-bold rounded-xl transition-all duration-300 hover:-translate-y-0.5 disabled:opacity-70 disabled:cursor-not-allowed disabled:hover:translate-y-0 flex items-center justify-center gap-2"
                   style={{ boxShadow: "0 8px 24px rgba(225,118,34,0.25)" }}
                 >
-                  Send Message
+                  {sending ? (
+                    <>
+                      <Loader2 size={18} className="animate-spin" />
+                      Sending...
+                    </>
+                  ) : (
+                    "Send Message"
+                  )}
                 </button>
               </form>
             )}
